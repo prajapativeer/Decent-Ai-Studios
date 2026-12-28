@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d"><link rel="manifest" href="manifest.json">
+<title>DECENT AI STUDIO</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="logo">✦</span><div><b>DECENT AI STUDIO</b><small>YOUR AI VIDEO CREATION STUDIO</small></div></div><span class="pill">BETA</span></header>
+<main>
+<section class="hero"><p class="eyebrow">CREATE BEYOND LIMITS</p><h1>अपनी कल्पना को<br><em>वीडियो बनाओ।</em></h1><p class="muted">कहानी लिखो, स्टाइल चुनो और अपना वीडियो आइडिया तैयार करो।</p></section>
+<section class="panel">
+<div class="section-head"><h2>🎬 वीडियो बनाएं</h2><span class="tag">AI WORKSPACE</span></div>
+<label for="prompt">आपका वीडियो प्रॉम्प्ट</label>
+<textarea id="prompt" placeholder="उदाहरण: बारिश में अकेला लड़का, सिनेमैटिक लाइटिंग, स्लो मोशन..."></textarea>
+<div class="two">
+<div><label for="mode">वीडियो मोड</label><select id="mode"><option>Text to Video</option><option>Image to Video</option></select></div>
+<div><label for="style">वीडियो स्टाइल</label><select id="style"><option>Cinematic Realistic</option><option>3D Animation</option><option>Anime</option><option>Bollywood Film</option><option>Documentary</option><option>Fantasy</option></select></div>
+</div>
+<div class="two">
+<div><label for="ratio">आस्पेक्ट रेशियो</label><select id="ratio"><option>9:16 — Reels / Shorts</option><option>16:9 — YouTube</option><option>1:1 — Square</option></select></div>
+<div><label for="duration">अवधि</label><select id="duration"><option>5 seconds</option><option>10 seconds</option><option>15 seconds</option></select></div>
+</div>
+<label>रेफरेंस फोटो (Image to Video के लिए)</label>
+<label class="upload" for="image">＋ फोटो चुनें <small>JPG / PNG</small></label><input id="image" type="file" accept="image/*" hidden>
+<div id="fileName" class="muted tiny">अभी कोई फोटो नहीं चुनी गई</div>
+<button id="generate">✨ वीडियो प्रॉम्प्ट तैयार करें</button>
+<div id="result" class="result hidden"><b>आपका तैयार प्रॉम्प्ट</b><p id="resultText"></p><button class="secondary" id="copy">कॉपी करें</button></div>
+<p class="notice">ध्यान दें: यह शुरुआती फ्री वर्जन है। असली AI वीडियो रेंडरिंग जोड़ने के लिए बाद में किसी वीडियो जनरेशन API या अपने सर्वर की जरूरत होगी।</p>
+</section>
+<section class="features"><h2>स्टूडियो टूल्स</h2><div class="tiles"><div>🎙️<b>AI Voice</b><small>जल्द आ रहा है</small></div><div>📝<b>AI Script</b><small>जल्द आ रहा है</small></div><div>🎵<b>Music</b><small>जल्द आ रहा है</small></div><div>🗂️<b>My Projects</b><small>जल्द आ रहा है</small></div></div></section>
+</main><footer>DECENT AI STUDIO · MADE FOR CREATORS</footer>
+<script src="app.js"></script><script>if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body></html>
